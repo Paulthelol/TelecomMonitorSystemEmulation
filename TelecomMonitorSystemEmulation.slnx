@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Dashboard/Dashboard.csproj" Id="8f69faa5-fe26-4b33-8f01-d8a1d8be2dca" />
+  <Project Path="DataCollector/DataCollector.vcxproj" Id="2d715974-7c2c-4a30-a367-349ceb91f93a" />
+</Solution>
